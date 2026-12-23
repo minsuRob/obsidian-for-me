@@ -15,7 +15,10 @@
               "state": {
                 "file": "book/소설/2026/변신 시골의사.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "변신 시골의사"
@@ -188,6 +191,7 @@
   },
   "active": "719af389de3f47f4",
   "lastOpenFiles": [
+    "Muse 쓰기 테스트.md",
     "book/소설/2026/파과.md",
     "book/소설/2026/변신 시골의사.md",
     "book/소설/2026/바이브코딩이 바꾼 부의 공식.md",
@@ -220,7 +224,6 @@
     "Personal/SeriesNumber/translate/android",
     "Personal/SeriesNumber/translate",
     "book/소설/2026/야후.md",
-    "book/소설/2026/야후-이력.md",
     "book/소설/2026/야후-네이버블로그.txt",
     "Pasted image 20261110120214.png",
     "Personal/ForYou-자기소개",
